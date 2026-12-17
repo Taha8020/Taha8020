@@ -27,15 +27,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Taha8020">
-    <img src="https://img.shields.io/badge/GitHub-Taha8020-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: Taha8020" />
-  </a>
-  <a href="https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Taha%20Batur%20%C3%96z-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn: Taha Batur Öz" />
-  </a>
-  <a href="mailto:tahabaturoz@gmail.com">
-    <img src="https://img.shields.io/badge/Email-tahabaturoz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: tahabaturoz@gmail.com" />
-  </a>
+  <a href="https://github.com/Taha8020"><img src="https://img.shields.io/badge/GitHub-Taha8020-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: Taha8020" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Taha%20Batur%20%C3%96z-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn: Taha Batur Öz" /></a>&nbsp;
+  <a href="mailto:tahabaturoz@gmail.com"><img src="https://img.shields.io/badge/Email-tahabaturoz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: tahabaturoz@gmail.com" /></a>
 </p>
 
 ---
@@ -154,13 +148,13 @@
       <p><strong>🇬🇧 EN:</strong> Collaborative Python programming exercises and shared team repository (2 forks).</p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/Taha8020/15EkimUYG">15EkimUYG</a></h3>
+      <h3>🛒 <a href="https://github.com/Taha8020/Tekrar-Alisveris_Sepeti-">Tekrar-Alisveris_Sepeti-</a></h3>
       <p>
-        <img src="https://custom-icon-badges.demolab.com/badge/C%23-512BD4?style=flat-square&logo=cshrp&logoColor=white" alt="C#" />
-        <img src="https://img.shields.io/badge/Uygulama%20%2F%20App-6E40C9?style=flat-square" alt="Application" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Sim%C3%BClasyon%20%2F%20Sim-6E40C9?style=flat-square" alt="Simulation" />
       </p>
-      <p><strong>🇹🇷 TR:</strong> C# programlama dili ile geliştirilmiş uygulama ve pratik çalışması.</p>
-      <p><strong>🇬🇧 EN:</strong> Application and programming practice project built with C#.</p>
+      <p><strong>🇹🇷 TR:</strong> Python ile geliştirilmiş konsol tabanlı alışveriş sepeti ve ürün yönetim simülasyonu.</p>
+      <p><strong>🇬🇧 EN:</strong> Console-based shopping cart and product management simulation built with Python.</p>
     </td>
   </tr>
 </table>
@@ -173,12 +167,12 @@
 
 ## 📚 Öğrenme Yolculuğu & Pratik Arşivi · Learning & Practice Archive
 
-> **🇹🇷** Temel Python kavramlarından (`Listeler`, `Nested Lists`, `Metotlar`, `Try-Except`) mini veri yönetimi uygulamalarına, ödevlere ve ortak depolara uzanan **14 pratik deposu** düzenli gelişim sürecini yansıtır.
+> **🇹🇷** Temel Python kavramlarından (`Listeler`, `Nested Lists`, `Metotlar`, `Try-Except`) mini veri yönetimi uygulamalarına, ödevlere ve ortak depolara uzanan **13 pratik deposu** düzenli gelişim sürecini yansıtır.
 >
-> **🇬🇧** A structured archive of **14 practice, assignment, and shared repositories** tracing steady progression from Python fundamentals (`Lists`, `Nested Lists`, `Methods`, `Try-Except`) to mini data-management workflows.
+> **🇬🇧** A structured archive of **13 practice, assignment, and shared repositories** tracing steady progression from Python fundamentals (`Lists`, `Nested Lists`, `Methods`, `Try-Except`) to mini data-management workflows.
 
 <details>
-<summary><strong>📂 Tüm Pratik, Ödev ve Ortak Depoları Görüntüle · View All Practice, Homework & Shared Repos (14)</strong></summary>
+<summary><strong>📂 Tüm Pratik, Ödev ve Ortak Depoları Görüntüle · View All Practice, Homework & Shared Repos (13)</strong></summary>
 
 <br />
 
@@ -193,7 +187,6 @@
 | **Mini Uygulama / Mini CRUD** | [`Tekrar-Personel_Kayit-`](https://github.com/Taha8020/Tekrar-Personel_Kayit-) | `Python` | Personel kayıt pratiği / *Staff registration practice* |
 | **Mini Uygulama / Mini CRUD** | [`Tekrar-Personel_Uygylamas-`](https://github.com/Taha8020/Tekrar-Personel_Uygylamas-) | `Python` | Personel uygulaması çalışması / *Staff management exercise* |
 | **Mini Uygulama / Mini CRUD** | [`Tekrar-Personel_Uygylamas-_Sil-`](https://github.com/Taha8020/Tekrar-Personel_Uygylamas-_Sil-) | `Python` | Personel silme işlemleri / *Staff deletion operations* |
-| **Mini Uygulama / Mini CRUD** | [`Tekrar-Alisveris_Sepeti-`](https://github.com/Taha8020/Tekrar-Alisveris_Sepeti-) | `Python` | Alışveriş sepeti uygulaması / *Shopping cart simulation* |
 | **Mini Uygulama / Mini CRUD** | [`Taha8020-Tekrar-Kayit_Formu-`](https://github.com/Taha8020/Taha8020-Tekrar-Kayit_Formu-) | `Python` | Kayıt formu pratiği / *Registration form exercise* |
 | **Ödev & Ortak / Course & Shared** | [`Odev-`](https://github.com/Taha8020/Odev-) | `Python` | Python ödev çalışması / *Python coursework assignment* |
 | **Ödev & Ortak / Course & Shared** | [`Odev-DevamEdicek-`](https://github.com/Taha8020/Odev-DevamEdicek-) | `—` | Devam eden ödev deposu / *Ongoing coursework repository* |
@@ -222,14 +215,6 @@
   />
 </p>
 
-<p align="center">
-  <img
-    height="168"
-    src="https://streak-stats.demolab.com?user=Taha8020&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"
-    alt="Taha8020 GitHub Streak Stats"
-  />
-</p>
-
 ---
 
 <!-- ========================================================================= -->
@@ -239,24 +224,14 @@
 ## 📬 İletişim · Connect With Me
 
 <p align="center">
-  <strong>🇹🇷 Projeler, iş birlikleri veya geri bildirimler için iletişime geçebilirsiniz.</strong><br />
-  <sub>🇬🇧 Open to project collaborations, discussions, and constructive feedback.</sub>
+  <strong>Projeler, iş birlikleri veya geri bildirimler için iletişime geçebilirsiniz.</strong><br />
+  <em>Open to project collaborations, discussions, and constructive feedback.</em>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Taha8020">
-    <img src="https://img.shields.io/badge/GitHub-Taha8020-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Ba%C4%9Flant%C4%B1%20Kur%20%2F%20Connect-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:tahabaturoz@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-tahabaturoz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<p align="center">
-  <code>tahabaturoz@gmail.com</code>
+  <a href="https://github.com/Taha8020"><img src="https://img.shields.io/badge/GitHub-Taha8020-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Taha%20Batur%20%C3%96z-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:tahabaturoz@gmail.com"><img src="https://img.shields.io/badge/Gmail-tahabaturoz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <!-- ========================================================================= -->
