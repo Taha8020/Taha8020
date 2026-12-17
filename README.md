@@ -1,14 +1,29 @@
 
-## 🌐 Socials:
-[![LinkedIn](https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/)](https://linkedin.com/in/Taha Batur Öz) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tahabaturoz@gmail.com) 
+# Selam, ben Taha Batur Öz 👋
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=Taha8020&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Taha8020&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Back-end Software Development** öğrencisiyim; Python, C# ve ASP.NET Core ekseninde sunucu tarafı uygulamalar, otomasyon araçları ve modüler CLI/web projeleri geliştiriyorum[cite: p13n-ltm]. Lise dönemindeki BT stajımda edindiğim iç donanım altyapısını bugün yazılım geliştirme ve ekip içi Git/GitHub iş akışlarıyla birleştiriyorum.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://taha8020.github.io/Taha-Batur-z-Web/index.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Taha8020&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Kullandığım ve Geliştirdiğim Teknolojiler
+
+- **Diller & Frameworkler:** Python, C#, ASP.NET Core, C++
+- **Web & Araçlar:** HTML5, CSS3, JavaScript, Git & GitHub, Playwright, VS Code, Spyder
+
+---
+
+## 🚀 Öne Çıkan Çalışmalar & Odak Alanlarım
+
+- **Kişisel Portfolyo Sitesi:** Biyografi, projeler, sertifikalar ve izlenen filmler gibi bölümlerle genişleyen web vitrinim ([Siteyi İncele](https://taha8020.github.io/Taha-Batur-z-Web/index.html)).
+- **Otomasyon & Veri Takibi:** Playwright ve web scraping kullanarak hedef içerik ve fiyat/indirim takibi yapan Python tabanlı Telegram bildirim botu çalışmaları.
+- **CLI & Ortak Projeler:** Sınıf/laboratuvar rezervasyon takibi, etkileşimli sınav aracı, personel/kayıt sistemleri, envanter CLI araçları ve ekip içi dallanma (`branch`) yapısıyla yürütülen ortak GitHub projeleri.
+
+---
+
+## 🌐 Bağlantılar
+
+- **Portfolyo:** [taha8020.github.io/Taha-Batur-z-Web](https://taha8020.github.io/Taha-Batur-z-Web/index.html)
+- **LinkedIn:** [linkedin.com/in/taha-batur-öz-3892553a3](https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/)
