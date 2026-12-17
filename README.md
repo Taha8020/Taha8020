@@ -197,42 +197,34 @@
 ---
 
 <!-- ========================================================================= -->
-<!--  GITHUB STATS                                                             -->
-<!-- ========================================================================= -->
-
-## 📊 GitHub İstatistikleri · GitHub Statistics
-
-<p align="center">
-  <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api?username=Taha8020&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9"
-    alt="Taha8020 GitHub Stats"
-  />
-  <img
-    height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taha8020&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9"
-    alt="Taha8020 Top Languages"
-  />
-</p>
-
----
-
-<!-- ========================================================================= -->
 <!--  CONTACT / CONNECT                                                        -->
 <!-- ========================================================================= -->
 
 ## 📬 İletişim · Connect With Me
 
 <p align="center">
-  <strong>Projeler, iş birlikleri veya geri bildirimler için iletişime geçebilirsiniz.</strong><br />
-  <em>Open to project collaborations, discussions, and constructive feedback.</em>
+  <strong>Projeler, iş birlikleri veya geri bildirimler için benimle iletişime geçebilirsiniz.</strong><br />
+  <em>Feel free to reach out for collaborations, projects, or constructive feedback.</em>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Taha8020"><img src="https://img.shields.io/badge/GitHub-Taha8020-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Taha%20Batur%20%C3%96z-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:tahabaturoz@gmail.com"><img src="https://img.shields.io/badge/Gmail-tahabaturoz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<table width="100%">
+  <tr>
+    <th width="33%" align="center">💻 GitHub</th>
+    <th width="34%" align="center">💼 LinkedIn</th>
+    <th width="33%" align="center">✉️ E-posta · Email</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Taha8020"><img src="https://img.shields.io/badge/GitHub-Taha8020-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    </td>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Taha%20Batur%20%C3%96z-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn" /></a>
+    </td>
+    <td align="center">
+      <a href="mailto:tahabaturoz@gmail.com"><img src="https://img.shields.io/badge/Gmail-tahabaturoz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    </td>
+  </tr>
+</table>
 
 <!-- ========================================================================= -->
 <!--  FOOTER                                                                   -->
