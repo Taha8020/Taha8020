@@ -10,7 +10,7 @@
 
 ## 🛠️ Kullandığım ve Geliştirdiğim Teknolojiler
 
-- **Diller & Frameworkler:** Python, C#, ASP.NET Core, C++
+- **Diller & Frameworkler:** Python, C#, ASP.NET Core
 - **Web & Araçlar:** HTML5, CSS3, JavaScript, Git & GitHub, Playwright, VS Code, Spyder
 
 ---
