@@ -26,4 +26,4 @@
 
 - **Portfolyo:** [taha8020.github.io/Taha-Batur-z-Web](https://taha8020.github.io/Taha-Batur-z-Web/index.html)
 - **LinkedIn:** [linkedin.com/in/taha-batur-öz-3892553a3](https://www.linkedin.com/in/taha-batur-%C3%B6z-3892553a3/)
-- **Mail:** [tahabaturoz@gmail.com)
+- **Mail:** tahabaturoz@gmail.com
